@@ -1,0 +1,12 @@
+{
+  "accuracy": 0.949,
+  "macro_precision": 0.9491237605434554,
+  "macro_recall": 0.9490000000000001,
+  "macro_f1": 0.9489964863679459,
+  "FAKE_precision": 0.941668306118434,
+  "FAKE_recall": 0.9573,
+  "FAKE_f1": 0.9494198155310919,
+  "REAL_precision": 0.9565792149684768,
+  "REAL_recall": 0.9407,
+  "REAL_f1": 0.9485731572047998
+}
