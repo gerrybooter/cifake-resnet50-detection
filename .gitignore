@@ -1,0 +1,28 @@
+# Datasets (large files)
+dataset/
+data/
+
+# Trained Models (over 100MB limit)
+*.h5
+*.keras
+*.pkl
+outputs/models/
+
+# Python Cache & Environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Academic templates and PDF dumps
+pdf_text_dump*.txt
+check_report.py
+dump_pdf_text*.py
+draw_flowchart.py
+*.pdf
+*.doc
+*.docx
